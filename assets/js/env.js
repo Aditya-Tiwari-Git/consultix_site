@@ -1,0 +1,5 @@
+﻿window.ENV = {
+  CONTACT_API_URL: "",
+  CONTACT_API_KEY: "",
+  WHATSAPP_NUMBER: "YOURNUMBER"
+};
